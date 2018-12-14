@@ -14,4 +14,4 @@ The Big Picture: Deep Specification for Ethereum
 
 Wishlist
 
-The FourL LLL-Like Frontend for Elle)
+The FourL LLL-Like Frontend for Elle
