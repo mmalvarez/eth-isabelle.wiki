@@ -112,12 +112,6 @@ Function ellesem (root, cp, state) {
             else return ellesem(root, cp@[0], state);
     }
     
-    // check if we are at the end of the program
-    // first, check for jumps
-    if(getnext (root, cp) = null) {
-    }
-    else {
-    }
 }
 
     
