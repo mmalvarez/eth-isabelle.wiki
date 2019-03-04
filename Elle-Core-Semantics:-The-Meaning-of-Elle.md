@@ -31,7 +31,6 @@ In the code below, “@” is list concatenation.
 * Elle's semantics also describes execution of invalid programs, with more than one jump target
     * In these cases, Elle's execution *nondeterministically splits*, creating “parallel” executions that separately move the program counter to *each* of the jump targets, and continue executing from there.
     * This behavior cannot be realized by the EVM, and is prevented by checks in Elle's compilation process that assure that programs with multiple labels will not compile successfully to EVM
-* See this diagram for some concrete examples: [Jumps in Elle - 3 Visual Examples](https://consensys.quip.com/yyuuA2ebdZom)
 
 ### conditional jumps
 
